@@ -456,7 +456,7 @@
 	window.Typed = Typed;
 
 	var defaults = {
-		strings: ["These are the default values...", "You know what you should do?", "Use your own!", "Have a great day!"],
+		strings: ["Web Developer,", "AEM Consultant,", "Web Powerhouse."],
 		stringsElement: null,
 		// typing speed
 		typeSpeed: 0,
