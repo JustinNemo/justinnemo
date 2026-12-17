@@ -88,7 +88,7 @@ function designForm() {
 $(document).ready(function() {
 	Typed.new("#writing-text", {
 		strings: [
-			"am a Web Developer.", "love coding.", "offer solutions."
+			"Web Developer,", "AEM Consultant,", "Web Powerhouse."
 		],
 		// Optionally use an HTML element to grab strings from (must wrap each string in a <p>)
 		stringsElement: null,
